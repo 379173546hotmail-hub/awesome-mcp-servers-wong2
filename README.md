@@ -250,6 +250,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Supabase](https://github.com/supabase-community/supabase-mcp)** - Connects to Supabase platform for database, auth, edge functions and more.
 - **[Supadata](https://github.com/supadata-ai/mcp)** - Official MCP server for [Supadata](https://supadata.ai) - YouTube, TikTok, X and Web data for makers.
 - **[Square](https://github.com/square/square-mcp-server)** - A Model Context Protocol (MCP) server for square
+- **[StackBiomed](https://github.com/379173546hotmail-hub/stackbiomed-mcp-biobench)** - Zero-cloud, read-only biomedical MCP server for adult NIH Upper Limits, PubMed-verified supplement & drug-nutrient interactions, NIH DSLD v9.4.0 (`N=121,959`) label lookup, and BioBench v1.0 (CC BY 4.0).
 - **[StarRocks](https://github.com/StarRocks/mcp-server-starrocks)** - Interact with [StarRocks](https://www.starrocks.io/)
 - **[Stripe](https://github.com/stripe/agent-toolkit)** - Interact with Stripe API
 - **[TalentoHQ](https://hr.talentohq.com/mcp)** – Connect to the [TalentoHQ HR software](https://talentohq.com/features/mcp) via MCP. Transform your organization with the AI first HR software.
